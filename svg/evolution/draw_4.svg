@@ -7,6 +7,9 @@
    id="svg360"
    sodipodi:docname="draw_4.svg"
    inkscape:version="1.4.4 (1:1.4.4+202605061432+dcaf3e7d9e)"
+   inkscape:export-filename="/home/ig/Рабочий стол/maluy/sy_0002.png"
+   inkscape:export-xdpi="125"
+   inkscape:export-ydpi="125"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -21,15 +24,15 @@
      inkscape:pageopacity="0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#505050"
-     inkscape:zoom="0.31725725"
-     inkscape:cx="776.97201"
-     inkscape:cy="866.80447"
+     inkscape:zoom="0.30832157"
+     inkscape:cx="956.79328"
+     inkscape:cy="371.36553"
      inkscape:window-width="1920"
      inkscape:window-height="1027"
      inkscape:window-x="0"
      inkscape:window-y="29"
      inkscape:window-maximized="1"
-     inkscape:current-layer="g241" />
+     inkscape:current-layer="svg360" />
   <defs
      id="defs54">
     <linearGradient
@@ -1129,10 +1132,10 @@
     </filter>
     <filter
        id="filter745"
-       x="-0.00097960566"
-       y="-0.0041395126"
-       width="1.0019592"
-       height="1.008279"
+       x="-0.10952955"
+       y="-0.0069613867"
+       width="1.2114942"
+       height="1.0139228"
        color-interpolation-filters="sRGB">
       <feGaussianBlur
          stdDeviation="0.85187846"
@@ -1448,6 +1451,32 @@
          stdDeviation="11.158 0"
          id="feGaussianBlur54" />
     </filter>
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter1"
+       x="-0.0023660467"
+       y="-0.0028221647"
+       width="1.0047321"
+       height="1.0056443">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="0.63929087"
+         id="feGaussianBlur1" />
+    </filter>
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter2"
+       x="-0.0023201742"
+       y="-0.0028218741"
+       width="1.0046403"
+       height="1.0056437">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="0.63929087"
+         id="feGaussianBlur2" />
+    </filter>
   </defs>
   <path
      d="m-8.75e-5 0h1920v1080h-1920z"
@@ -1521,7 +1550,8 @@
      id="g241">
     <g
        transform="matrix(.90838 0 .52446 .90838 -47.773 -666.23)"
-       id="g149">
+       id="g149"
+       style="filter:url(#filter1)">
       <path
          d="m -1018.3386,1922.3 638.5386,0 0,-543.66 -324.65247,0 z"
          fill="url(#linearGradient5)"
@@ -1775,7 +1805,8 @@
     </g>
     <g
        transform="matrix(.90838 0 -.52446 .90838 3709.6 -666.23)"
-       id="g240">
+       id="g240"
+       style="filter:url(#filter2)">
       <path
          d="m -1459.8,1922.3 638.51043,0.056 -313.88613,-543.66 -324.6243,-0.056 z"
          fill="url(#linearGradient5)"
